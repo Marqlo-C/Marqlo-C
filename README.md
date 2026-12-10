@@ -1,42 +1,47 @@
-# Hello, World! I'm Marq 👋
+# Hi, I'm Marq Lott 👋
 
-Navy veteran. Former enterprise tech sales. Now CS senior at UC Davis (graduating '26).
+**Software Engineer** · UC Davis CS '26 · US Navy CTN vet · Former enterprise telecom sales  
+Open to **new grad SWE roles** (full-stack & AI systems) — Sacramento / Bay Area / Remote
 
-My background shaped how I approach code — sales taught me that users care about ease-of-use above almost everything else, and the military gave me a systematic approach to debugging and problem-solving. My philosophy: *good software shouldn't only exist for edge cases.*
-
-Right now I'm focused on **AI tooling, prompt engineering, and cloud/CI-CD** — actively seeking internships and new grad SWE roles in Sacramento/Bay Area.
-
----
-
-## 🎓 Education
-
-- **UC Davis** — B.S. Computer Science *(Expected June 2026)*
-- **San Joaquin Delta College** — A.S. Computer Science, Mathematics & Physics — *Summa Cum Laude, 4.0 GPA*
-- **Los Angeles City College** — A.S. Physics — *High Honors*
+🌐 **[marqlott.dev](https://marqlott.dev)** · 💼 **[LinkedIn](https://www.linkedin.com/in/marq-lott)** · 📧 **[marq@marqlott.dev](mailto:marq@marqlott.dev)**
 
 ---
 
-## 🔨 Projects
+Sales taught me that users care about clarity and ease of use above bells and whistles. The Navy taught me to debug systems from first principles. My philosophy: *good software should work for every case, not just the happy path.*
 
-- **[Toes Down](https://toesdown.vercel.app)**: Multiplayer "Heads Up"–style mobile word game. Up/down to score, left/right up to skip. (TypeScript/React, Next.js)
-- **[Embergency](https://github.com/Marqlo-C/Embergency--Wildfire_Response_Tool)**: Wildfire & cell-tower alert tool built at HackDavis 2025. Overlays real-time fire data with comms tower locations to identify dead zones for first responders. (React, Next.js, Google Maps API, OpenCellID)
-- **[Ms. Pac-Man Agent](https://github.com/Marqlo-C/Ms_Pac-Man--Agent)**: Reinforcement learning agent using Deep Q-Networks (DQN), including standard and bonus agents. (Python, Jupyter)
-- **[Connect 4 AI](https://github.com/Marqlo-C/Connect_4_Player--Agent)**: Game engine with minimax, alpha-beta pruning, and Monte Carlo agents. (Python)
-- **[Secret Message Encoder](https://github.com/Marqlo-C/Secret_Message_Encoder)**: Hidden message embedding in traffic timing, with probability analysis and buffer dynamics visualization. (Python, Jupyter)
-- **[Grocers Gauntlet](https://github.com/Marqlo-C/Grocers_Gauntlet--Roguelite_Game)**: Story-driven grocery roguelite. Led game design, inventory screens, and movement systems; managed contributor sync and merge conflicts across the team. (GDScript/Godot)
-- **Trashform** *(private)*: AI-powered recycling recognition app. Trained an ML model to classify waste items from images and built a real-time feedback interface. (Python, Claude API, ML)
-- **EcoCAR Mobility Team Backend** *(private)*: Developed API scripts for real-time vehicle data ingestion on the miocar platform; designed data sorting and tracking protocols; built an internal diagnostics chatbot for team documentation and analytics. (API scripting, MongoDB)
+Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer** while shipping full-stack products and AI tooling.
 
 ---
 
-## 🧾 Involvement
+## 🔨 Selected Projects
 
-- **EcoCAR EV Challenge** → developer on UC Davis's DOE-sponsored EV competition team.
-- **CAAA Leadership Scholar & Student Alumni Association** → UC Davis alumni scholarship recipient and active SAA member.
-- **NSBE (National Society of Black Engineers)** → active member.
-- **Google Developers Student Club (GDSC)** → learning developer, 2024–2025 cohort.
-- **UC Davis AvenueE Program Advisor (PA)** → mentoring community college transfer students — women, first-generation, and underrepresented students in engineering and CS — through their transition to UC Davis.
-- **Physics/Math/CS Club (PMCS)** → past research on elliptical universe modeling and solar system simulations in Python.
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Mail Pilot** | Privacy-first AI career platform & Chrome companion (MV3). Triages Gmail job alerts via 3-tier inference (2ms deterministic parsers → local Ollama → 6 BYOK cloud providers), tailors ATS-ready résumés, and encrypts tokens with AES-256-GCM. ~150k LOC · 1,234 tests. | Next.js, React 19, TypeScript, PostgreSQL, Prisma, Ollama, Upstash Redis | [Live](https://mailpilot-prod.vercel.app) · [Code](https://github.com/Marqlo-C/mailpilot) |
+| **SafeHaven** | Crisis-support PWA disguised inside working Calculator, News, and Weather apps. Features a duress PIN, zero-cache network-only service worker, encrypted GridFS evidence journal, Mapbox shelter search, and a Socket.io crisis gateway. | Next.js, Node.js, Socket.io, MongoDB, Mapbox GL, OpenRouter | [Live](https://safehavenone.onrender.com) · [Code](https://github.com/Marqlo-C/SafeHaven) |
+| **Toes Down** | UC Davis "Heads Up"–style mobile party game with custom touch-gesture controls (swipe up/down to score, sideways to skip), shareable custom decks, offline support, and Android TWA packaging. | Next.js 15, React 19, TypeScript, Tailwind CSS | [Live](https://toesdown.vercel.app) · [Code](https://github.com/Marqlo-C/toes_down--game) |
+| **EcoCAR / MioCar Backend** | EV fleet telematics pipeline for 50+ connected cars (FastAPI + Tampermonkey ingestion), migrated 11 exposed frontend secrets behind JWT-validated services, resolved a 4-month signup outage, and built a LangChain + MongoDB RAG assistant. | FastAPI, Python, Next.js, PostgreSQL, MongoDB, Docker | *(private)* |
+
+<details>
+<summary><strong>More builds</strong> — simulations, hackathons, games & AI agents</summary>
+
+- **[N-Body Lab](https://github.com/Marqlo-C/nbody-lab)** ([Live](https://nbody.marqlott.dev)) — Interactive browser N-body gravity simulation comparing Barnes-Hut vs. exact O(n²) with leapfrog integration.
+- **[Embergency](https://github.com/Marqlo-C/Embergency--Wildfire_Response_Tool)** — HackDavis wildfire & cell-tower alert map surfacing communications dead zones for first responders. *(JavaScript, REST APIs)*
+- **[Grocer's Gauntlet](https://github.com/Marqlo-C/Grocers_Gauntlet--Roguelite_Game)** ([Play](https://generss.itch.io/grocers-gauntlet)) — Procedural grocery roguelite in Godot 4 with haggling, persistent inventory, and custom shaders. *(GDScript, Godot)*
+- **[Connect 4 AI](https://github.com/Marqlo-C/Connect_4_Player--Agent)** — Adversarial search engine with minimax, alpha-beta pruning, and 4-thread Monte Carlo rollouts. *(Python)*
+- **[Ms. Pac-Man Agent](https://github.com/Marqlo-C/Ms_Pac-Man--Agent)** — Deep Q-Network (DQN) reinforcement learning agents with training plots and archived weights. *(Python, Jupyter)*
+- **[Secret Message Encoder](https://github.com/Marqlo-C/Secret_Message_Encoder)** — Covert timing-channel encoding with probability analysis and buffer-dynamics visualization. *(Python, Jupyter)*
+
+</details>
+
+---
+
+## 🧭 Background
+
+- **AI Evaluator & Trainer** · *DataAnnotation & Handshake AI Fellowship (2026–present)* — Auditing frontier LLM code and multi-step reasoning in Python and SQL for silent logic bugs, complexity regressions, and missed edge cases.
+- **Mobility Team Backend Engineer** · *UC Davis EcoCAR / MioCar (2025–2026)* — Built fleet telematics ingestion, hardened API authentication, and shipped an internal RAG assistant.
+- **Enterprise Telecom Sales** · *Spectrum Enterprise & Cogent Communications (2016–2021)* — Delivered 14 enterprise fiber, SD-WAN, and BGP network deployments across 30+ commercial facilities and Tier 1 data centers.
+- **Cryptologic Technician (Networking)** · *US Naval Reserve (2013–2017)* — Network defense, vulnerability assessments, and incident response across classified multi-site commands.
 
 ---
 
@@ -44,32 +49,36 @@ Right now I'm focused on **AI tooling, prompt engineering, and cloud/CI-CD** —
 
 **Languages**
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="36" height="36"/>
 </p>
 
-**Frameworks & Tools**
+**Frameworks & Infrastructure**
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" alt="Prisma" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="36" height="36"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="36" height="36"/>
 </p>
 
-**Currently Exploring:** CI/CD pipelines · Kubernetes · containerization · LLMs & MCP · prompt engineering
+**Currently Exploring:** CI/CD pipelines · Kubernetes · safe agent interfaces & MCP · local LLM inference
 
 ---
 
-## 📫 Let's Connect
+## 🎓 Education & Community
 
-- 🌐 [Portfolio](https://marqlo-c.github.io)
-- 💼 [LinkedIn](https://www.linkedin.com/in/marq-lott)
-- 📧 [marquiseclott@gmail.com](mailto:marquiseclott@gmail.com)
+- **UC Davis** — B.S. Computer Science *(June 2026 · 3.82 GPA)*
+- **San Joaquin Delta College** — A.S. Computer Science & Physics *(Summa Cum Laude · 4.0 GPA)*
+- **Los Angeles City College** — A.S. Physics *(High Honors)*
+
+**Community:** UC Davis AvenueE Program Advisor (mentored 60 first-gen engineering transfer students) · EcoCAR EV Challenge · CAAA Leadership Scholar & SAA · NSBE · Google Developer Student Club (GDSC)
