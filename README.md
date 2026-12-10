@@ -26,7 +26,7 @@ Right now I audit frontier LLM code and reasoning as an **AI Evaluator & Trainer
 <summary><strong>More builds</strong> — simulations, hackathons, games & AI agents</summary>
 
 - **[N-Body Lab](https://github.com/Marqlo-C/nbody-lab)** ([Live](https://nbody.marqlott.dev)) — Interactive browser N-body gravity simulation comparing Barnes-Hut vs. exact O(n²) with leapfrog integration.
-- **[Embergency](https://github.com/Marqlo-C/Embergency--Wildfire_Response_Tool)** — HackDavis wildfire & cell-tower alert map surfacing communications dead zones for first responders. *(JavaScript, REST APIs)*
+- **[Embergency](https://github.com/Marqlo-C/embergency-wildfire-response)** ([Live](https://embergency.marqlott.dev/)) — Live wildfire, smoke, power-grid, hospital routing, and FCC cell-tower readiness app built at HackDavis 2025 for California GovOps. *(React, TypeScript, Tailwind CSS, Leaflet, Vercel)*
 - **[Grocer's Gauntlet](https://github.com/Marqlo-C/Grocers_Gauntlet--Roguelite_Game)** ([Play](https://generss.itch.io/grocers-gauntlet)) — Procedural grocery roguelite in Godot 4 with haggling, persistent inventory, and custom shaders. *(GDScript, Godot)*
 - **[Connect 4 AI](https://github.com/Marqlo-C/connect-4-player-agent)** ([Live](https://connect4.marqlott.dev)) — Adversarial search engine with minimax, alpha-beta pruning, and 4-thread Monte Carlo rollouts. *(Python)*
 - **[Ms. Pac-Man Agent](https://github.com/Marqlo-C/Ms_Pac-Man--Agent)** — Deep Q-Network (DQN) reinforcement learning agents with training plots and archived weights. *(Python, Jupyter)*
